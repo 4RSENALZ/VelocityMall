@@ -1,0 +1,50 @@
+{
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 1000,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 1163.718,
+    "medianResTime" : 1192.5,
+    "minResTime" : 330.0,
+    "maxResTime" : 1734.0,
+    "pct1ResTime" : 1690.0,
+    "pct2ResTime" : 1708.9499999999998,
+    "pct3ResTime" : 1725.0,
+    "throughput" : 567.5368898978434,
+    "receivedKBytesPerSec" : 159.0655150397276,
+    "sentKBytesPerSec" : 159.61975028376844
+  },
+  "seckill_success" : {
+    "transaction" : "seckill_success",
+    "sampleCount" : 500,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 813.2799999999994,
+    "medianResTime" : 851.5,
+    "minResTime" : 330.0,
+    "maxResTime" : 1218.0,
+    "pct1ResTime" : 1130.0,
+    "pct2ResTime" : 1151.95,
+    "pct3ResTime" : 1182.0,
+    "throughput" : 406.83482506102524,
+    "receivedKBytesPerSec" : 119.58718978844588,
+    "sentKBytesPerSec" : 114.42229454841333
+  },
+  "business_reject_soldout_or_duplicate" : {
+    "transaction" : "business_reject_soldout_or_duplicate",
+    "sampleCount" : 500,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 1514.1560000000006,
+    "medianResTime" : 1565.0,
+    "minResTime" : 1139.0,
+    "maxResTime" : 1734.0,
+    "pct1ResTime" : 1708.9,
+    "pct2ResTime" : 1722.0,
+    "pct3ResTime" : 1728.98,
+    "throughput" : 283.7684449489217,
+    "receivedKBytesPerSec" : 75.65311081157775,
+    "sentKBytesPerSec" : 79.80987514188422
+  }
+}

@@ -1,0 +1,3 @@
+﻿"concurrency","stock","arrival","durationSeconds","requests","throughputReqPerSec","avgMs","p95Ms","p99Ms","systemErrorCount","systemErrorRatePct","successfulPredebits","soldOutBusinessRejects","redisStockAfter","redisBoughtUsers","mqSent","persistedOrders","mqOrdersMatchedWithin90s","pendingOrderCountAfter90s"
+"500","250","synchronized one-shot burst; 1s ramp","1.146","500","436.3","703.95","1128","1133","0","0","250","250","0","250","250","3","False","247"
+"1000","500","synchronized one-shot burst; 1s ramp","1.762","1000","567.54","1163.72","1708","1725","0","0","500","500","0","500","500","88","False","412"

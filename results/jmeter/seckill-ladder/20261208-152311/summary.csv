@@ -1,0 +1,2 @@
+﻿"concurrency","stock","arrival","durationSeconds","requests","throughputReqPerSec","avgMs","p95Ms","p99Ms","systemErrorCount","systemErrorRatePct","successfulPredebits","soldOutBusinessRejects","redisStockAfter","redisBoughtUsers","mqSent","persistedOrders"
+"100","50","synchronized one-shot burst; 1s ramp","0.436","100","229.36","360.07","434","435","0","0","50","50","0","50","50","50"

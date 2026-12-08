@@ -1,0 +1,50 @@
+{
+  "GET category tree" : {
+    "transaction" : "GET category tree",
+    "sampleCount" : 31026,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 20.286211564494327,
+    "medianResTime" : 22.0,
+    "minResTime" : 2.0,
+    "maxResTime" : 165.0,
+    "pct1ResTime" : 37.0,
+    "pct2ResTime" : 41.0,
+    "pct3ResTime" : 66.0,
+    "throughput" : 1036.1341170184344,
+    "receivedKBytesPerSec" : 362.04270758540946,
+    "sentKBytesPerSec" : 153.80115799492387
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 62029,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 20.10553128375428,
+    "medianResTime" : 22.0,
+    "minResTime" : 2.0,
+    "maxResTime" : 165.0,
+    "pct1ResTime" : 35.0,
+    "pct2ResTime" : 38.0,
+    "pct3ResTime" : 49.0,
+    "throughput" : 2071.292616956623,
+    "receivedKBytesPerSec" : 775.3578522577387,
+    "sentKBytesPerSec" : 316.55648285930147
+  },
+  "GET search SKUs" : {
+    "transaction" : "GET search SKUs",
+    "sampleCount" : 31003,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 19.924716962874456,
+    "medianResTime" : 22.0,
+    "minResTime" : 2.0,
+    "maxResTime" : 163.0,
+    "pct1ResTime" : 36.0,
+    "pct2ResTime" : 40.0,
+    "pct3ResTime" : 56.9900000000016,
+    "throughput" : 1036.9936782954812,
+    "receivedKBytesPerSec" : 414.042705476302,
+    "sentKBytesPerSec" : 163.04295137262937
+  }
+}
