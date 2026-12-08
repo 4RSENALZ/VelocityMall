@@ -1,4 +1,3 @@
 # Keep GitHub language statistics focused on the Java backend.
-velocity-mall-admin-web/** linguist-vendored
-results/** linguist-generated
-build/** linguist-generated
+* linguist-vendored
+*.java -linguist-vendored
