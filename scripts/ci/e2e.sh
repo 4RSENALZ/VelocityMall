@@ -981,7 +981,7 @@ wait_mysql_equals "SELECT status FROM sms_seckill_activity WHERE id = ${admin_ac
 admin_seckill_preheat="${LOG_DIR}/admin-seckill-preheat.json"
 call_once_success "admin seckill activity preheat" POST "http://127.0.0.1:8080/api/v1/admin/seckill/activities/${admin_activity_id}/preheat" "${admin_seckill_preheat}" \
   -H "${ADMIN_AUTH_HEADER}"
-wait_redis_equals "admin seckill stock after preheat" "8" GET velocitymall:seckill:stock:${admin_sku_id}
+wait_redis_equals "admin seckill stock after preheat" "8" GET velocitymall:seckill:{${admin_sku_id}}:stock
 
 admin_seckill_list="${LOG_DIR}/admin-seckill-list.json"
 call_once_success "admin seckill activity list" GET "http://127.0.0.1:8080/api/v1/admin/seckill/activities?page=1&size=10&skuId=${admin_sku_id}" "${admin_seckill_list}" \
@@ -1311,13 +1311,13 @@ wait_mysql_equals "SELECT COUNT(1) FROM mq_consume_log WHERE topic = 'order-refu
 # ============================================
 # Seckill
 # ============================================
-redis_cli DEL velocitymall:seckill:stock:2001 velocitymall:seckill:bought:2001 >/dev/null
-redis_cli SET velocitymall:seckill:stock:2001 5 >/dev/null
+redis_cli DEL 'velocitymall:seckill:{2001}:stock' 'velocitymall:seckill:{2001}:bought' >/dev/null
+redis_cli SET 'velocitymall:seckill:{2001}:stock' 5 >/dev/null
 seckill_response="${LOG_DIR}/seckill-execute.json"
 call_once_success "seckill execute" POST "http://127.0.0.1:8080/api/v1/seckill/execute/2001" "${seckill_response}" \
   -H "${USER_AUTH_HEADER}"
-wait_redis_equals "seckill stock after execute" "4" GET velocitymall:seckill:stock:2001
-wait_redis_equals "seckill bought marker" "1" SISMEMBER velocitymall:seckill:bought:2001 ${USER_ID}
+wait_redis_equals "seckill stock after execute" "4" GET 'velocitymall:seckill:{2001}:stock'
+wait_redis_equals "seckill bought marker" "1" SISMEMBER 'velocitymall:seckill:{2001}:bought' ${USER_ID}
 seckill_order_sn="$(wait_mysql_non_empty "SELECT order_sn FROM oms_order WHERE order_sn LIKE 'SEC_%' AND user_id = ${USER_ID} AND order_type = 1 LIMIT 1" "seckill order persisted" 120)"
 wait_mysql_equals "SELECT status FROM oms_order WHERE order_sn = '${seckill_order_sn}'" "0" "seckill order wait-pay status"
 

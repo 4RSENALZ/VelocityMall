@@ -79,8 +79,8 @@ def do_setup():
     # 3. 预热 Redis 秒杀库存
     try:
         r = get_redis_client()
-        r.set(f"velocitymall:seckill:stock:{SKU_ID}", SECKILL_STOCK)
-        r.delete(f"velocitymall:seckill:bought:{SKU_ID}")
+        r.set(f"velocitymall:seckill:{{{SKU_ID}}}:stock", SECKILL_STOCK)
+        r.delete(f"velocitymall:seckill:{{{SKU_ID}}}:bought")
         result["steps"].append({"step": "warmup_redis", "ok": True, "msg": f"stock_key={SECKILL_STOCK}"})
     except Exception as e:
         result["steps"].append({"step": "warmup_redis", "ok": False, "msg": str(e)})
